@@ -1,0 +1,20 @@
+# Java / IntelliJ / Maven
+target/
+*.class
+.idea/
+*.iml
+*.log
+.mvn/
+help.txt
+
+# Frontend / VS Code
+.vscode/
+node_modules/
+.DS_Store
+dist/
+build/
+
+# Banco de Dados e Diversos
+*.exe
+*.sql
+.env
